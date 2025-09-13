@@ -1,0 +1,13 @@
+# Ignore environment config
+.env
+# Ignore SQLite DB
+app/data/*.db
+# Ignore logs
+*.log
+# Ignore vendor (if using Composer)
+vendor/
+composer.lock
+# Ignore test output
+.phpunit.result.cache
+# Ignore minified assets
+public/assets/all.min.*
